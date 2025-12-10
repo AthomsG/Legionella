@@ -1,0 +1,74 @@
+# From Papers
+
+Burstein et al. 2009
+lpg0080  ceg3
+lpg0090  lem1
+lpg0096  ceg4
+lpg0191  ceg5
+lpg0240  ceg8
+lpg0285  lem2
+lpg0437  ceg14
+lpg0519  ceg17
+lpg0696  lem3
+lpg1101  lem4
+lpg1110  lem5
+lpg1120  lem6
+lpg1121  ceg19
+lpg1145  lem7
+lpg1290  lem8
+lpg1426  vpdC
+lpg1491  lem9
+lpg1496  lem10
+lpg1598  lem11
+lpg1625  lem12
+lpg1702  lem13
+lpg1851  lem14
+lpg1933  lem15
+lpg1947  lem16
+lpg1949  lem17
+lpg1969  lem18
+lpg2166  lem19
+lpg2216  lem20
+lpg2248  lem21
+lpg2328  lem22
+lpg2406  lem23
+lpg2411  lem24
+lpg2422  lem25
+lpg2433  ceg30
+lpg2504  ceg32
+lpg2523  lem26
+lpg2529  lem27
+lpg2603  lem28
+lpg2804  lem29
+lpg2826  ceg34
+
+
+Burstein et al. 2016
+RalF          lpg1950
+SidM/DrrA     lpg2464
+LepB          lpg2490
+SidC          lpg2511
+SdcA          lpg2510
+SdeA          lpg2157
+SdeB          lpg2156
+SdeC          lpg2153
+SdeD          lpg2509
+SidH          lpg2829
+SidJ          lpg2155
+LegA2         lpg2215
+LegA3         lpg2300
+LegA5         lpg2322
+LegA7         lpg0403
+LegA8         lpg0695
+LegA10        lpg0038
+LegA11        lpg0436
+LegA14        lpg2452
+LegAS4        lpg1718
+LegAU13/AnkB  lpg2144
+LegK1         lpg1483
+LegK2         lpg2137
+LegS2         lpg2176
+LubX/LegU2    lpg2830
+SetA          lpg1978
+MavN          lpg2815
+RavC          lpg0107

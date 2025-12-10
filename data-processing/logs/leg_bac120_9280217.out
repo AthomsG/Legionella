@@ -1,0 +1,40 @@
+##LiSC job info: the temporary directory of your job is also available read-only until 3 days after job end on the login nodes (login01/login02) under this path: /lisc/slurm/node-h01/tmp/slurm-9280217
+[Tue Dec  2 10:32:42 AM CET 2025] Starting bac120 pipeline
+ Genomes:   /lisc/project/dome/pollak/gaehtgens/data/legionella-genomes/fasta
+ Output:    /lisc/project/dome/pollak/gaehtgens/Legionella-Project/outputs/data-processing/tree
+ CPUS:      32
+[Tue Dec  2 10:32:46 AM CET 2025] Running gtdbtk identify...
+[2025-12-02 10:32:47] INFO: GTDB-Tk v2.5.2
+[2025-12-02 10:32:47] INFO: gtdbtk identify --genome_dir /lisc/project/dome/pollak/gaehtgens/data/legionella-genomes/fasta --extension .fna.gz --out_dir /lisc/project/dome/pollak/gaehtgens/Legionella-Project/outputs/data-processing/tree/gtdbtk_identify --cpus 32
+[2025-12-02 10:32:47] INFO: Using GTDB-Tk reference data version r226: /lisc/opt/mirror/GTDBTk/r226
+[2025-12-02 10:32:48] INFO: Identifying markers in 1,439 genomes with 32 threads.
+[2025-12-02 10:32:48] TASK: Running Prodigal V2.6.3 to identify genes.
+[2025-12-02 10:40:46] INFO: Completed 1,439 genomes in 7.95 minutes (180.96 genomes/minute).
+[2025-12-02 10:40:46] WARNING: Prodigal skipped 97 genomes due to pre-existing data, see warnings.log
+[2025-12-02 10:40:47] TASK: Identifying TIGRFAM protein families.
+[2025-12-02 10:45:01] INFO: Completed 1,439 genomes in 4.23 minutes (340.54 genomes/minute).
+[2025-12-02 10:45:01] TASK: Identifying Pfam protein families.
+[2025-12-02 10:45:15] INFO: Completed 1,439 genomes in 14.16 seconds (101.61 genomes/second).
+[2025-12-02 10:45:15] INFO: Annotations done using HMMER 3.4 (Aug 2023).
+[2025-12-02 10:45:15] TASK: Summarising identified marker genes.
+[2025-12-02 10:46:24] INFO: Completed 1,439 genomes in 1.15 minutes (1,252.46 genomes/minute).
+[2025-12-02 10:46:24] INFO: Done.
+[Tue Dec  2 10:46:24 AM CET 2025] gtdbtk identify done.
+[Tue Dec  2 10:46:24 AM CET 2025] Running gtdbtk align...
+[2025-12-02 10:46:26] INFO: GTDB-Tk v2.5.2
+[2025-12-02 10:46:26] INFO: gtdbtk align --identify_dir /lisc/project/dome/pollak/gaehtgens/Legionella-Project/outputs/data-processing/tree/gtdbtk_identify --out_dir /lisc/project/dome/pollak/gaehtgens/Legionella-Project/outputs/data-processing/tree/gtdbtk_align --cpus 32 --skip_gtdb_refs
+[2025-12-02 10:46:26] INFO: Using GTDB-Tk reference data version r226: /lisc/opt/mirror/GTDBTk/r226
+[2025-12-02 10:46:27] INFO: Aligning markers in 1,439 genomes with 32 CPUs.
+[2025-12-02 10:46:27] INFO: Processing 1,439 genomes identified as bacterial.
+[2025-12-02 10:46:27] TASK: Generating concatenated alignment for each marker.
+[2025-12-02 10:46:29] INFO: Completed 1,439 genomes in 1.61 seconds (892.07 genomes/second).
+[2025-12-02 10:46:29] TASK: Aligning 120 identified markers using hmmalign 3.4 (Aug 2023).
+[2025-12-02 10:47:01] INFO: Completed 120 markers in 31.24 seconds (3.84 markers/second).
+[2025-12-02 10:47:01] TASK: Masking columns of bacterial multiple sequence alignment using canonical mask.
+[2025-12-02 10:47:05] INFO: Completed 1,439 sequences in 3.76 seconds (382.83 sequences/second).
+[2025-12-02 10:47:05] INFO: Masked bacterial alignment from 41,084 to 5,036 AAs.
+[2025-12-02 10:47:05] INFO: 0 bacterial user genomes have amino acids in <10.0% of columns in filtered MSA.
+[2025-12-02 10:47:05] INFO: Creating concatenated alignment for 1,439 bacterial user genomes.
+[2025-12-02 10:47:05] INFO: Done.
+[Tue Dec  2 10:47:05 AM CET 2025] gtdbtk align done.
+ERROR: Expected MSA file not found: /lisc/project/dome/pollak/gaehtgens/Legionella-Project/outputs/data-processing/tree/gtdbtk_align/gtdbtk.bac120.msa.fasta.gz

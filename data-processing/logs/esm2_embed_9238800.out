@@ -1,0 +1,8 @@
+##LiSC job info: the temporary directory of your job is also available read-only until 3 days after job end on the login nodes (login01/login02) under this path: /lisc/slurm/node-h08/tmp/slurm-9238800
+##LiSC GPU info: IDs 0 on node-h08
+Total sequences: 196767
+Effectors: 84
+Non-effectors: 196683
+Embeddings saved to /lisc/project/dome/pollak/gaehtgens/data/legionella-genomes/embeddings/embeddings_esm2.npy
+Plot saved to /lisc/project/dome/pollak/gaehtgens/Legionella-Project/data-processing/plots/umap_effectors_esm2.png
+Coordinates saved to /lisc/project/dome/pollak/gaehtgens/data/legionella-genomes/embeddings/umap_coordinates_esm2.tsv

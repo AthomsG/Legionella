@@ -1,0 +1,5 @@
+##LiSC job info: the temporary directory of your job is also available read-only until 3 days after job end on the login nodes (login01/login02) under this path: /lisc/slurm/node-b02/tmp/slurm-9238909
+Using 40 workers with chunk size 50000
+
+Found 31948 samples with Legionella
+Saved to /lisc/project/dome/pollak/gaehtgens/data/legionella-genomes/metagenomic-samples/legionella_samples.txt
